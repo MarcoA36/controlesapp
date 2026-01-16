@@ -1,0 +1,66 @@
+{
+  "name": "Control Alert - Reporta Controles",
+  "short_name": "Control Alert",
+  "description": "App en tiempo real para reportar y confirmar controles policiales. Recibe alertas de otros usuarios sobre controles activos.",
+  "start_url": "/?utm_source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#0A66CC",
+  "categories": ["navigation", "travel"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-narrow.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Reportar Control",
+      "short_name": "Reportar",
+      "description": "Reporta rápidamente un nuevo control policial",
+      "url": "/?action=report",
+      "icons": [
+        {
+          "src": "/icon-shortcut.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}
